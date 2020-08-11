@@ -14,7 +14,8 @@ What worked well?
 
 
 What could be improved?
-* Team understanding of what needed to be done
+
+* Team understanding of what needed to be done for successful implementation of a community
 *  Task delegation
 * Data integration with Manifest and Git
 * Time management for algorithm development
