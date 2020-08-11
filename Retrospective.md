@@ -15,8 +15,8 @@ What worked well?
 
 What could be improved?
 * Team understanding of what needed to be done
-*  Task Delegation
-* Data Integration with Manifest and Git
+*  Task delegation
+* Data integration with Manifest and Git
 * Time management for algorithm development
 * Frequency of paired programming 
 * Implementation of what we learned for Apex best practices
