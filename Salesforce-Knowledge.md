@@ -1,0 +1,1 @@
+Salesforce Knowledge is enabled. Salesforce Knowledge helps the user organize content with Topics. The user can search for and comment on articles. 
