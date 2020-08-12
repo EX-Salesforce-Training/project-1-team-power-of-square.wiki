@@ -1,5 +1,4 @@
                                                        Welcome to the Power-of-Square
-##Welcome to Our Community  
 
 ## Home
 ## Find Your Account
