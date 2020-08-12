@@ -1,3 +1,3 @@
 # Overview
 
-* The Create and Submit A Ticket page is a Service Cloud implementation. This page helps users jumpstart the case process and provides deflection for your representatives. After verifying the name and email, the Create and Submit A Ticket page allows users to select the case reason and submit the case.
+* The Create and Submit A Ticket page is a Service Cloud implementation. This page helps users jumpstart the case process and provides deflection for your representatives. After verifying the name and email, the Create and Submit A Ticket page allows users to input the case reason from a pre-defined picklist. After the user clicks the Save button, a new case is created and is automatically assigned to a representative who can change the staging and comment on the case.
