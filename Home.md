@@ -4,7 +4,7 @@
 ## About Us
 ## Find Your Account
 ## Create a Case
-## View Your Past Cases
+## Pending Deliveries
 ## Find Shipping Details
 ## Find Your Account
 ## Past Delivery
