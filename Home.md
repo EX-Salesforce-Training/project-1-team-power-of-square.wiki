@@ -1,12 +1,12 @@
                                                        Welcome to the Power-of-Square
 ##Welcome to Our Community  
 
-## About Us
+## Home
 ## Find Your Account
 ## Create a Case
 ## Pending Deliveries
 ## Find Shipping Details
 ## Find Your Account
-## Past Delivery
+## Past Deliveries
 ## Purchase Our Products
 
